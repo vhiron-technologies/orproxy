@@ -1,0 +1,11 @@
+# API keys — never commit these
+keys.json
+
+# Node
+node_modules/
+npm-debug.log*
+
+# Runtime
+proxy.pid
+proxy.log
+*.log
